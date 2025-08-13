@@ -1,0 +1,55 @@
+{
+  "server": {
+    "url": "https://api.hubapi.com/"
+  },
+  "authentication": [
+  {
+    "schema_parameters": {
+      "in": "header"
+    },
+    "type": "apiKey",
+    "value": "API_KEY"
+  },
+  {
+    "schema_parameters": {
+      "in": "query"
+    },
+    "type": "apiKey",
+    "value": "API_KEY"
+  }
+],
+  "operations": [
+  {
+    "description": "Record a subscription state between multiple HubSpot contacts and a marketing event, using HubSpot contact ids.",
+    "name": "record_marketing_event_attendance"
+  },
+  {
+    "description": "Record a subscription state between multiple HubSpot contacts and a marketing event, using contact email addresses. If contact is not present it will be automatically created. If you set params",
+    "name": "log_marketing_event_attendance"
+  },
+  {
+    "description": "",
+    "name": "post__marketing_v3_marketing_events_events_delete_archive_batch"
+  },
+  {
+    "description": "",
+    "name": "archive_marketing_event_by_ids"
+  },
+  {
+    "description": "",
+    "name": "get_marketing_event_by_external_id_and_account_id"
+  },
+  {
+    "description": "",
+    "name": "cancel_marketing_event_by_external_id"
+  },
+  {
+    "description": "",
+    "name": "upsert_email_subscriber_by_external_event_id"
+  },
+  {
+    "description": "",
+    "name": "upsert_marketing_event_subscriber_by_external_id"
+  }
+]
+}

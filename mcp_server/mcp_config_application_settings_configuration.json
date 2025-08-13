@@ -1,0 +1,31 @@
+{
+  "server": {
+    "url": "https://api.hubapi.com/"
+  },
+  "authentication": [
+  {
+    "schema_parameters": {
+      "in": "header"
+    },
+    "type": "apiKey",
+    "value": "API_KEY"
+  },
+  {
+    "schema_parameters": {
+      "in": "query"
+    },
+    "type": "apiKey",
+    "value": "API_KEY"
+  }
+],
+  "operations": [
+  {
+    "description": "",
+    "name": "get__marketing_v3_marketing_events__app_id__settings_get_all"
+  },
+  {
+    "description": "",
+    "name": "post__marketing_v3_marketing_events__app_id__settings_create"
+  }
+]
+}

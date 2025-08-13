@@ -1,0 +1,27 @@
+{
+  "server": {
+    "url": "https://api.hubapi.com/"
+  },
+  "authentication": [
+  {
+    "schema_parameters": {
+      "in": "header"
+    },
+    "type": "apiKey",
+    "value": "API_KEY"
+  },
+  {
+    "schema_parameters": {
+      "in": "query"
+    },
+    "type": "apiKey",
+    "value": "API_KEY"
+  }
+],
+  "operations": [
+  {
+    "description": "Search for marketing events that have an event id that starts with the query string",
+    "name": "get__marketing_v3_marketing_events_events_search_do_search"
+  }
+]
+}
